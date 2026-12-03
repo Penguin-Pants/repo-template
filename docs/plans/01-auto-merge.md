@@ -22,7 +22,7 @@ Active repos first: HandfullOfBandits, COIN-wizard, Clawdio, JoyFox, JobIntervie
 3. **You:** Approve the list. Then Claude applies it with `gh api` (or you apply it in **Settings > Rules**).
 4. **Claude:** Turn on **Allow auto-merge** and **Automatically delete head branches** in each repo (`gh repo edit --enable-auto-merge --delete-branch-on-merge`).
 5. **Claude:** In `repo-template`, edit the shared agent instructions:
-   - After opening a PR, run `gh pr merge --auto --squash`.
+   - After opening a PR, run `gh pr merge --auto --squash` only when the user authorized merging that PR or approved an auto-merge scope. Auto-merge is a merge request. Without that authorization, open the PR and stop.
    - Subscribe to PR activity for review comments.
    - Create a backup check-in only if no subscription is possible. Never more than one per PR.
 6. **Claude:** Sync that change to downstream repos through the existing sync process.

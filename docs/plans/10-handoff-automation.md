@@ -20,7 +20,11 @@ A new session continues work from one short line. You never copy a long prompt b
 
 ## Steps (Claude)
 1. Read the current plan files in HandfullOfBandits (`docs/prototype/11-build-plan.md`) and COIN-wizard (`docs/plan.md`). Pick one format.
-2. Write the skill and the done-step in `repo-template`. Run `scripts/sync-skills.py` and `scripts/validate-skills.py`.
+2. Write the skill and the done-step in `repo-template`:
+   1. Add `.agents/skills/next-phase/SKILL.md`.
+   2. Register both `.agents/skills/next-phase/SKILL.md` and `.claude/skills/next-phase/SKILL.md` in `.agents/ownership.json`. The scripts and downstream sync ignore unregistered skills.
+   3. Add the five required evaluation cases for `next-phase` to `.agents/shared/skill-evaluations.json`.
+   4. Run `scripts/sync-skills.py`, then `scripts/validate-skills.py`.
 3. Bring the two plan files up to date. One PR each.
 4. Sync to the other repos.
 
