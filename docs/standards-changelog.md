@@ -1,5 +1,8 @@
 # Standards changelog
 
+## Unreleased
+Adds `writing-build-plans` (23 skills, 115 evaluation cases): decision-complete handoff plans for a fresh session on a smaller model. `executing-build-plans` now uses a plan's preflight, read budget, verified evidence, exact literals, declared failures and done-when checks. `delivering-features` and `preparing-implementation` point to the new skill for handoffs.
+
 ## 2.1
 Approved D01-D12: severity and disposition, two review variants, decision checkpoints, authorization modes, dynamic inputs, canonical discovery, 22 skills with synchronized Claude copies and static and behavioral evaluation scaffolding.
 
