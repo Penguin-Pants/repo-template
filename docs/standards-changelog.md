@@ -5,6 +5,8 @@ Adds `writing-build-plans` (23 skills, 115 evaluation cases): decision-complete 
 
 Adds a PR follow-up rule: auto-merge with required checks replaces polling check-ins; resolve review threads; at most one backup check-in per PR.
 
+Updates four skills. `executing-build-plans` finds the resume point and checks the directory and branch before the first edit. `writing-build-plans` requires a typed contract for each changed layer boundary. `evaluating-agent-skills` requires fixtures and criteria that a do-nothing run fails. `auditing-error-messages` corrects a garbled authorization rule. All 23 boundary evaluation cases now name a fixture and an expected primary skill. No behavioral case has been run.
+
 ## 2.1
 Approved D01-D12: severity and disposition, two review variants, decision checkpoints, authorization modes, dynamic inputs, canonical discovery, 22 skills with synchronized Claude copies and static and behavioral evaluation scaffolding.
 
